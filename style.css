@@ -1,0 +1,78 @@
+h1, h2 {
+    font-family: 'Saira', sans-serif;
+    color: #333432;
+}
+
+p{
+    font-family: 'Releway', sans-serif;
+}
+
+nav {
+    background-color: gray;
+    display: flex ;
+    align-items: center;
+    justify-content: space-between;
+    min-height: 70px;
+
+
+    
+}
+
+body {
+    background-image: url(https://wallpapers.com/images/hd/yellow-aesthetic-desktop-o2n9ugnawbgqtnqu.jpg)
+    
+};
+
+.button{
+    background-color: white;
+    color: black;
+    ;
+
+}
+
+
+
+.button:hover{
+    background-color: yellow;
+    color: black;
+}
+
+ul{
+    display: flex;
+    list-style-type: none;
+    
+    
+}
+
+.dash:hover{
+    border-bottom: solid 2px yellow;
+}
+
+
+a{
+    text-decoration: none;
+    margin-right: 15px;
+    
+}
+ 
+.container {
+    display: flex;
+    width: 60%;
+}
+
+
+.imgart {
+    width: 300px;
+}
+
+aside {
+    
+    background-color: #E8D82A;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+main{
+    display: flex;
+}
